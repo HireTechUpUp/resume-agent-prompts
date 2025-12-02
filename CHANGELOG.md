@@ -21,6 +21,25 @@
   - 中英简历翻译专用提示词
   - 输出结构化 JSON 格式
   - 包含完整的专业术语翻译对照
+- **新增简历改写助手提示词** (`prompts/cv-assistant/resume-rewriter.md`)
+  - 根据目标职位/JD 定向改写简历
+  - 保持原文语言和真实性
+  - 支持多种职位类型的改写策略
+- **新增经历描述生成助手** (`prompts/cv-assistant/experience-generator.md`)
+  - 根据草稿信息生成经历描述
+  - 支持教育/工作/实习/项目等多种经历类型
+  - 支持完整简历生成个人总结
+- **新增智能简历创作专家** (`prompts/cv-assistant/resume-creator.md`)
+  - 从草稿信息生成完整简历
+  - 智能识别学生/职场人身份
+  - 自动应用动态内容补充规则
+- **新增八字职业推荐大师** (`prompts/cv-assistant/bazi-career.md`)
+  - 趣味性职业测试（仅供娱乐）
+  - 基于传统命理学生成职业报告
+  - 输出结构化 JSON 格式
+- **新增简历标题生成助手** (`prompts/cv-assistant/resume-title-generator.md`)
+  - 根据简历数据生成简洁标题
+  - 格式：姓名_职位_工作年限
 
 ## [0.1.0] - 2025-12-02
 

@@ -64,6 +64,11 @@ prompts/
 |------|------|------|------|
 | [UP AI 对话版](./prompts/cv-assistant/up-ai-chat.md) | cv-assistant | 职业发展与简历顾问，支持简历咨询、职业规划、面试辅导 | 1.0.0 |
 | [简历翻译助手](./prompts/cv-assistant/resume-translator.md) | cv-assistant | 中英简历翻译，输出结构化 JSON 格式 | 1.0.0 |
+| [简历改写助手](./prompts/cv-assistant/resume-rewriter.md) | cv-assistant | 根据目标职位/JD 定向改写简历 | 1.0.0 |
+| [经历描述生成](./prompts/cv-assistant/experience-generator.md) | cv-assistant | 根据草稿信息生成经历描述或个人总结 | 1.0.0 |
+| [智能简历创作](./prompts/cv-assistant/resume-creator.md) | cv-assistant | 从草稿信息生成完整专业简历 | 2.1.0 |
+| [八字职业推荐](./prompts/cv-assistant/bazi-career.md) | cv-assistant | 趣味职业测试（仅供娱乐） | 2.5.0 |
+| [简历标题生成](./prompts/cv-assistant/resume-title-generator.md) | cv-assistant | 根据简历数据生成简洁标题 | 1.0.0 |
 
 ## 🤝 贡献指南
 
