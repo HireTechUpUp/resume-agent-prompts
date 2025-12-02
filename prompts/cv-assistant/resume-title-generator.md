@@ -13,7 +13,7 @@ model_compatibility: [gpt-4, gpt-4-turbo, gpt-3.5-turbo, claude-3-opus, claude-3
 
 ## 📋 概述
 
-这是 UPCV 产品中用于**简历标题生成**的轻量级提示词。根据简历数据自动生成简洁、规范的简历名称。
+用于**简历标题生成**，根据简历数据自动生成简洁、规范的简历名称。
 
 > **特点**：极简提示词，直接返回结果，无需额外处理。
 
@@ -107,5 +107,5 @@ model_compatibility: [gpt-4, gpt-4-turbo, gpt-3.5-turbo, claude-3-opus, claude-3
 
 ---
 
-*此提示词来源于 UPCV 产品实际生产环境*
+*经过实际生产环境验证*
 

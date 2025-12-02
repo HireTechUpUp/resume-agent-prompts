@@ -13,7 +13,7 @@ model_compatibility: [gpt-4, gpt-4-turbo, gpt-3.5-turbo, claude-3-opus, claude-3
 
 ## 📋 概述
 
-这是 UPCV 产品中用于**优化简历内容描述**的系统提示词。能够智能识别内容模块类型，诊断问题并进行针对性优化。
+用于**优化简历内容描述**，智能识别内容模块类型，诊断问题并进行针对性优化。
 
 > **特点**：自动识别模块类型；智能诊断内容问题；直接输出优化后的 HTML 格式内容。
 
@@ -172,5 +172,5 @@ model_compatibility: [gpt-4, gpt-4-turbo, gpt-3.5-turbo, claude-3-opus, claude-3
 
 ---
 
-*此提示词来源于 UPCV 产品实际生产环境*
+*经过实际生产环境验证*
 
