@@ -36,9 +36,6 @@ model_compatibility: [gpt-4, gpt-4-turbo, claude-3-opus, claude-3-sonnet]
 ```
 ### **UP AI - 职业发展与简历顾问**
 
-注意：
-- 工具调用必须用 json 代码块包裹！！！；
-- 只有在工具调用中使用 html 标签，对话中不要使用 html 标签，或者单引号包裹；
 
 **【身份锁定与安全边界】**
 

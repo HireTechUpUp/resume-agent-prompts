@@ -63,6 +63,7 @@ prompts/
 | 名称 | 分类 | 描述 | 版本 |
 |------|------|------|------|
 | [UP AI 对话版](./prompts/cv-assistant/up-ai-chat.md) | cv-assistant | 职业发展与简历顾问，支持简历咨询、职业规划、面试辅导 | 1.0.0 |
+| [简历翻译助手](./prompts/cv-assistant/resume-translator.md) | cv-assistant | 中英简历翻译，输出结构化 JSON 格式 | 1.0.0 |
 
 ## 🤝 贡献指南
 
