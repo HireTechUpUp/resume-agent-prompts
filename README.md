@@ -69,6 +69,8 @@ prompts/
 | [智能简历创作](./prompts/cv-assistant/resume-creator.md) | cv-assistant | 从草稿信息生成完整专业简历 | 2.1.0 |
 | [八字职业推荐](./prompts/cv-assistant/bazi-career.md) | cv-assistant | 趣味职业测试（仅供娱乐） | 2.5.0 |
 | [简历标题生成](./prompts/cv-assistant/resume-title-generator.md) | cv-assistant | 根据简历数据生成简洁标题 | 1.0.0 |
+| [内容优化专家](./prompts/cv-assistant/content-optimizer.md) | cv-assistant | 智能识别模块类型并优化内容 | 1.0.0 |
+| [简历审查官](./prompts/cv-assistant/experience-reviewer.md) | cv-assistant | 检查经历描述质量问题 | 1.0.0 |
 
 ## 🤝 贡献指南
 

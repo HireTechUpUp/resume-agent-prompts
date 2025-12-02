@@ -40,6 +40,12 @@
 - **新增简历标题生成助手** (`prompts/cv-assistant/resume-title-generator.md`)
   - 根据简历数据生成简洁标题
   - 格式：姓名_职位_工作年限
+- **新增简历内容优化专家** (`prompts/cv-assistant/content-optimizer.md`)
+  - 智能识别模块类型，诊断内容问题
+  - 支持工作经历、项目经验、技能描述等多模块优化
+- **新增简历审查官** (`prompts/cv-assistant/experience-reviewer.md`)
+  - 检查经历描述质量问题
+  - 输出 3 个核心问题的 JSON 诊断报告
 
 ## [0.1.0] - 2025-12-02
 
