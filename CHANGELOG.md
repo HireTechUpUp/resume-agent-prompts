@@ -13,6 +13,10 @@
 - 创建 README.md、CONTRIBUTING.md 等基础文档
 - 创建提示词目录结构 (`prompts/`)
 - 添加提示词模板示例
+- **新增 UP AI 对话版提示词** (`prompts/cv-assistant/up-ai-chat.md`)
+  - 职业发展与简历顾问系统提示词
+  - 支持 CVList、CVDetail 工具调用
+  - 特别针对应届生求职场景优化
 
 ## [0.1.0] - 2025-12-02
 
