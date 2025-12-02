@@ -1,0 +1,17 @@
+# 提示词目录
+
+此目录用于存放所有开源的系统提示词。
+
+## 目录结构
+
+```
+prompts/
+├── cv-assistant/      # 简历助手相关提示词
+├── code-review/       # 代码审查相关提示词
+├── writing/           # 写作辅助相关提示词
+├── translation/       # 翻译相关提示词
+└── general/           # 通用提示词
+```
+
+请按照 CONTRIBUTING.md 中的格式规范添加提示词。
+
