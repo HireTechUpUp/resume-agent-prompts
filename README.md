@@ -1,9 +1,7 @@
 # UPCV Prompts
 
 <p align="center">
-  <strong>🚀 生产就绪的 AI 系统提示词集合</strong>
-  <br>
-  <sub>所有提示词均经过 UPCV 生产环境验证，复制即用</sub>
+  分享构建简历 Agent 所需的各种场景提示词
 </p>
 
 <p align="center">
