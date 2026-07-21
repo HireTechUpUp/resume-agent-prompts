@@ -1,62 +1,33 @@
 # Changelog
 
-本文档记录项目的所有重要变更。
-
-格式基于 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.0.0/)，
-本项目遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
+本文档记录项目的重要变更。格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.0.0/)，版本号遵循[语义化版本](https://semver.org/lang/zh-CN/)。
 
 ## [Unreleased]
 
-### Changed
-- 精简 README.md 内容结构
-  - 简化项目描述，更自然易读
-  - 添加在线体验地址 (upcv.tech)
-  - 移除路线图章节，聚焦提示词分享
-
 ### Added
-- 初始化项目结构
-- 创建 Cursor 规则文件
-- 创建 README.md、CONTRIBUTING.md 等基础文档
-- 创建提示词目录结构 (`prompts/`)
-- 添加提示词模板示例
-- **新增 UP AI 对话版提示词** (`prompts/cv-assistant/up-ai-chat.md`)
-  - 职业发展与简历顾问系统提示词
-  - 支持 CVList、CVDetail 工具调用
-  - 特别针对应届生求职场景优化
-- **新增简历翻译助手提示词** (`prompts/cv-assistant/resume-translator.md`)
-  - 中英简历翻译专用提示词
-  - 输出结构化 JSON 格式
-  - 包含完整的专业术语翻译对照
-- **新增简历改写助手提示词** (`prompts/cv-assistant/resume-rewriter.md`)
-  - 根据目标职位/JD 定向改写简历
-  - 保持原文语言和真实性
-  - 支持多种职位类型的改写策略
-- **新增经历描述生成助手** (`prompts/cv-assistant/experience-generator.md`)
-  - 根据草稿信息生成经历描述
-  - 支持教育/工作/实习/项目等多种经历类型
-  - 支持完整简历生成个人总结
-- **新增智能简历创作专家** (`prompts/cv-assistant/resume-creator.md`)
-  - 从草稿信息生成完整简历
-  - 智能识别学生/职场人身份
-  - 自动应用动态内容补充规则
-- **新增八字职业推荐大师** (`prompts/cv-assistant/bazi-career.md`)
-  - 趣味性职业测试（仅供娱乐）
-  - 基于传统命理学生成职业报告
-  - 输出结构化 JSON 格式
-- **新增简历标题生成助手** (`prompts/cv-assistant/resume-title-generator.md`)
-  - 根据简历数据生成简洁标题
-  - 格式：姓名_职位_工作年限
-- **新增简历内容优化专家** (`prompts/cv-assistant/content-optimizer.md`)
-  - 智能识别模块类型，诊断内容问题
-  - 支持工作经历、项目经验、技能描述等多模块优化
-- **新增简历审查官** (`prompts/cv-assistant/experience-reviewer.md`)
-  - 检查经历描述质量问题
-  - 输出 3 个核心问题的 JSON 诊断报告
+
+- 新增简历诊断、简历视觉表达、职位推荐、面试指导和职业规划提示词
+- 增加全仓公开边界，明确私有调用协议与数据结构不属于开源内容
+
+### Changed
+
+- 将 UP AI 对话版更新为工具无关的多场景职业伙伴
+- 将简历翻译升级为双向与多语言本地化流程
+- 将简历改写升级为定向版本工作流，并增加原稿保护与用户确认
+- 重写简历创建、经历生成、内容优化和经历审查提示词，禁止推演或虚构用户事实
+- 将简历标题生成调整为只使用已提供信息
+- 将八字职业提示词明确限定为娱乐内容，与证据型职业规划分离
+- 统一提示词文档的日期、版本、使用说明和人类可读输出约定
+
+### Security
+
+- 移除公开文件中的私有工具标识、调用示例、接口定义、字段结构和产品动作协议
+- 增加贡献检查项，避免后续提交再次混入内部实现细节
 
 ## [0.1.0] - 2025-12-02
 
 ### Added
-- 🎉 项目创建
-- 基础目录结构
-- 项目规则配置
 
+- 初始化项目结构与贡献规范
+- 发布第一批简历创建、翻译、改写、内容优化和辅助提示词
+- 添加 MIT License
